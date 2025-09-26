@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+dist/
+coverage/
+.env
+.env.*
+Dockerfile.*
+docker-compose.override.yml
+*.log
+*.DS_Store
